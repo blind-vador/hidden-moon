@@ -1,0 +1,15 @@
+{
+    "name": "blind-vador/hidden-moon",
+    "description": "Pot de miel éditorial PHP : texte collé → labyrinthe de pages liées (crawlers et humains)",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Honeypot\\": "src/"
+        }
+    }
+}

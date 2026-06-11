@@ -1,0 +1,17 @@
+# ── honeypot-corpus — coller dans robots.txt du site hôte ──
+# Remplacer {PREFIX} par route_prefix (ex. hidden_moon ou honeypot)
+Allow: /{PREFIX}/index
+Allow: /{PREFIX}/maze
+Allow: /{PREFIX}/read
+Allow: /{PREFIX}/glossary
+Allow: /{PREFIX}/about
+Allow: /{PREFIX}/feed
+Disallow: /{PREFIX}/admin
+Disallow: /{PREFIX}/help
+Disallow: /{PREFIX}/compose
+Disallow: /{PREFIX}/ingest
+Disallow: /{PREFIX}/preview_maze
+Disallow: /{PREFIX}/publish_maze
+Disallow: /{PREFIX}/del_maze
+# Sitemap dédié optionnel :
+# Sitemap: https://example.org/{PREFIX}/sitemap
